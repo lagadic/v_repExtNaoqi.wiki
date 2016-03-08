@@ -30,7 +30,7 @@ zz      0.0041430603	0.0026024207	0.0026024207
 ``````
 Now, our simulation is no more falling apart.
 
-We have to enable the control loop of all the joints, and to choose the right PID. We choose a PID of 0.1 by default, but for the :
+In order to be able to execute the plugin that Marco Cognetti wrote, we have now to enable the control loop of all the joints, and to choose the right PID. We choose a PID of 0.1 by default, but for the :
 * NeckPith
 * R/LHipRoll
 * R/LHipPitch
@@ -159,7 +159,7 @@ if (sim_call_type==sim_childscriptcall_actuation) then
 -- with V-REP 3.1.3 and later: 
 end 
 ------------------------------------------------------------------------------ 
-
+``````
 Our only problem is that right now, Romeo is flying instead of standing on the floor. To resolve this problem, we just need to delete the base_link_visual bloc, which is not useful to us.
 
 And now, Romeo is working.
