@@ -4,10 +4,13 @@ To create the model of Romeo in V-REP we need the URDF model and the meshes. You
 
 We import the URDF model, using the plugin in V-Rep:
 
-If you have some meshes which are not recognized, you might need to change the paths in the romeo.urdf : 
-<mesh filename="package://romeo_description/meshes/Torso.dae" scale="1 1 1"/>
+If you have some meshes which are not recognized, you might need to change the paths in the romeo.urdf :
+
+`<mesh filename="package://romeo_description/meshes/Torso.dae" scale="1 1 1"/>`
+
 to
-<mesh filename="/path/of/the/right/directory/romeo_description/meshes/Torso.dae" scale="1 1 1"/>
+
+`<mesh filename="/path/of/the/right/directory/romeo_description/meshes/Torso.dae" scale="1 1 1"/>`
 
 Once your model has been correctly imported in V-Rep, you have to check if all the inertia and mass are also correct. It can be quickly see once you start the simulation. If some parts are doing weird stuff, the problem might be the inertia parameters which are wrong. In our case, we have the body, the right and left thigh which are going crazy.
 
